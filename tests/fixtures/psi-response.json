@@ -1,0 +1,13 @@
+{
+  "id": "https://example.com/",
+  "lighthouseResult": {
+    "requestedUrl": "https://example.com/",
+    "categories": { "performance": { "id": "performance", "score": 0.82 } },
+    "audits": {
+      "first-contentful-paint": { "numericValue": 1200.5 },
+      "largest-contentful-paint": { "numericValue": 2400 },
+      "total-blocking-time": { "numericValue": 150 },
+      "cumulative-layout-shift": { "numericValue": 0.05 }
+    }
+  }
+}
